@@ -1,4 +1,4 @@
-CCCBib takes its commands as webOS launch parameters so the TV needs no open port. It is off by default. Turn it on once in Settings (Playback, then Remote Control).
+CCCBib takes its commands as webOS launch parameters so the TV needs no open port. It is off by default. Turn it on once in Settings (Playback, then Remote Control). Tried on a real TV with `luna-send`, an MQTT client and Home Assistant.
 
 A command is a small JSON object. If the app is not running it starts and runs the command. If it is already running it just gets the command and nothing restarts. An app that sits behind another app stays there and only `play` brigns it to the front. An app that was not running always starts in front.
 
